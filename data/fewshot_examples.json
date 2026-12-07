@@ -1,0 +1,50 @@
+[
+  {
+    "ad_id": "86ee0d72c50d66ce8440564b666f6dbd89764ebf",
+    "target": {
+      "employer": "Mälardalens Logistik Bemanning AB",
+      "municipality": "Eskilstuna",
+      "employment_type": null,
+      "working_hours_type": null,
+      "duration": null,
+      "salary_type": null,
+      "driving_license_required": true,
+      "experience_required": true,
+      "application_deadline": null,
+      "skills": ["CE-behörighet", "digitalt förarkort", "YKB/ADR-intyg", "truckkort A1-4", "erfarenhet av släpkörning", "svenska i tal och skrift"],
+      "summary": "Mälardalens Logistik Bemanning AB söker tre CE-chaufförer för dagtidsarbete med stycke- och partigods i Eskilstuna. Du behöver CE-behörighet, digitalt förarkort, YKB/ADR-intyg, truckkort och erfarenhet av släpkörning."
+    }
+  },
+  {
+    "ad_id": "14d1681b91c33d5b2cc3fa970a76bb9210a95888",
+    "target": {
+      "employer": "Veterankraft",
+      "municipality": null,
+      "employment_type": null,
+      "working_hours_type": "Deltid",
+      "duration": null,
+      "salary_type": null,
+      "driving_license_required": null,
+      "experience_required": true,
+      "application_deadline": null,
+      "skills": ["truckkort A2, B1 och B3", "skjutstativtruck", "varumottagning", "plock", "flytande svenska", "serviceinriktad", "noggrann"],
+      "summary": "Veterankraft söker en pensionerad truckförare för lagerarbete på 50 % hos en kund med ett nytt centrallager, med start omgående. Du behöver truckkort A2, B1 och B3, erfarenhet som truckförare och flytande svenska."
+    }
+  },
+  {
+    "ad_id": "45400e0e3b659461ad35a82a141e4cd06fad54e0",
+    "target": {
+      "employer": "Sjuksyrra AB",
+      "municipality": "Hudiksvall",
+      "employment_type": null,
+      "working_hours_type": "Deltid",
+      "duration": "11 dagar - upp till 3 månader",
+      "salary_type": null,
+      "driving_license_required": null,
+      "experience_required": true,
+      "application_deadline": null,
+      "skills": ["legitimerad sjuksköterska", "minst 2 års arbetslivserfarenhet", "erfarenhet av ortopedivård"],
+      "summary": "Sjuksyrra AB söker en legitimerad sjuksköterska med erfarenhet av ortopedivård för ett uppdrag på 80 % i Hudiksvall mellan 29 april och 2 juni 2024. Arbetet är främst nattetid, men du behöver kunna arbeta även dag och kväll."
+    }
+  }
+]
